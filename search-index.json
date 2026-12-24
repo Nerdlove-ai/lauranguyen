@@ -1,5 +1,56 @@
 [
   {
+    "title": "Would an audit catch the mistakes everyone approved?",
+    "url": "/posts/research/2026-12-24-would-an-audit-catch-the-mistakes-everyone-approved/",
+    "category": "research",
+    "date": "December 24, 2026",
+    "excerpt": "A practical way to check what your AI review process misses is to sample cases where people agreed with the system.",
+    "tags": [
+      "posts",
+      "Human Oversight",
+      "Accountability",
+      "Responsible AI"
+    ],
+    "content": "Your team overruled 12 AI recommendations last month. You checked all 12. What did you learn about the hundreds of times the team agreed? In an editorial for Information Systems Frontiers , Denis Dennehy and colleagues identify an open research question. Could auditing AI systems improve transparency, accountability and trust? Here’s one way I’d explore that question in a business. Take a random sample of approved expense claims where the reviewer agreed with AI. Give a second reviewer the receipts and policy, keeping the original recommendation hidden. Ask them to decide independently. Then investigate disagreements against the evidence. A difference of opinion might reveal an ambiguous policy. A missed duplicate receipt gives you a specific error to track. After changing the review process, repeat the exercise with a fresh sample. Keep a separate measure for trust. Ask reviewers how confident they feel in the system. Agreement alone can’t tell you whether someone trusted the advice or felt rushed. The editors proposed research on auditing. They didn’t test this exercise or show that audits increase trust. Source — Denis Dennehy et al. Artificial Intelligence (AI) and Information Systems: Perspectives to Responsible AI . Information Systems Frontiers (2023). Source DOI: https://doi.org/10.1007/s10796-022-10365-3",
+    "series": "human-oversight-100",
+    "publication_date": "2026-12-24",
+    "source_doi": "https://doi.org/10.1007/s10796-022-10365-3"
+  },
+  {
+    "title": "Who answers when a customer challenges an AI decision?",
+    "url": "/posts/research/2026-12-24-who-answers-when-a-customer-challenges-an-ai-decision/",
+    "category": "research",
+    "date": "December 24, 2026",
+    "excerpt": "A refund dispute shows why a name in the approval log only answers part of the customer’s question.",
+    "tags": [
+      "posts",
+      "Human Oversight",
+      "Accountability",
+      "Responsible AI"
+    ],
+    "content": "A customer returns a parcel on time. The warehouse scans it two days late. An AI system flags the refund as overdue, and a manager agrees. The approval log gives you the manager’s name. Can anyone get the customer their money back? Claudio Novelli, Mariarosaria Taddeo and Luciano Floridi describe seven parts of accountability. They include who must explain a decision, who can question it, which standard applies and what happens after review. Here’s how I’d apply that framework. The returns team explains which timestamp it used. An appeals officer checks the courier receipt against the refund policy. If the drop-off date counts, the officer can issue the refund. The team can then look for other customers affected by the same rule. Try tracing one complaint from the first challenge to the final correction. Where does the next person lose the authority to act? This is a hypothetical example. The authors offer a framework for organising accountability. They didn’t test whether customers felt anyone took responsibility. Source — Claudio Novelli et al. Accountability in Artificial Intelligence: What It Is and How It Works . AI & Society (2024). Source DOI: https://doi.org/10.1007/s00146-023-01635-y",
+    "series": "human-oversight-100",
+    "publication_date": "2026-12-24",
+    "source_doi": "https://doi.org/10.1007/s00146-023-01635-y"
+  },
+  {
+    "title": "Can your reviewer spot an AI mistake in time?",
+    "url": "/posts/research/2026-12-24-can-your-reviewer-spot-an-ai-mistake-in-time/",
+    "category": "research",
+    "date": "December 24, 2026",
+    "excerpt": "In a landing game, people found it harder to predict how an AI would finish a manoeuvre.",
+    "tags": [
+      "posts",
+      "Human Oversight",
+      "Accountability",
+      "Responsible AI"
+    ],
+    "content": "Imagine you can stop an automated payment until the moment it leaves the bank. How much warning would you need to spot a mistake? Markus Christen and colleagues describe a lab experiment in which people watched the opening seconds of recorded landings in a lunar lander game. They had to predict whether the spacecraft would land safely or crash. People predicted the outcome correctly 68% of the time for a human expert and 58% for AI . They took longer to judge AI landings. When estimating their own accuracy, they missed the gap. Those percentages tell us how well observers could predict an outcome. They tell us nothing about which pilot landed more safely. The game also didn’t measure trust or actual interventions at work. Before giving someone a stop button, replay a mix of successful and failed transactions. Pause each one while there’s still time to act. Ask the reviewer which payments they would stop and why. Count both the errors they caught and the good payments they would have delayed. Source — Markus Christen et al. Who is controlling whom? Reframing “meaningful human control” of AI systems in security . Ethics and Information Technology (2023). Source DOI: https://doi.org/10.1007/s10676-023-09686-x",
+    "series": "human-oversight-100",
+    "publication_date": "2026-12-24",
+    "source_doi": "https://doi.org/10.1007/s10676-023-09686-x"
+  },
+  {
     "title": "Human control starts with understanding the system",
     "url": "/posts/research/2026-11-25-human-control-starts-with-understanding-the-system/",
     "category": "research",
